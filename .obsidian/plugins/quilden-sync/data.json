@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "githubToken": "ghu_kIJPmZRfhRw5zYtycdbY461PGzv4w10VSWvP",
+    "githubUsername": "windwaker",
+    "repoOwner": "windwaker",
+    "repoName": "obsidian-sync",
+    "branch": "main",
+    "autoSyncInterval": 0,
+    "syncOnSave": true,
+    "encryptionEnabled": false,
+    "encryptionScope": "markdown",
+    "syncOnStartup": false,
+    "excludePatterns": [
+      ".obsidian/",
+      ".trash/",
+      ".DS_Store"
+    ],
+    "commitMessage": "Quilden Sync: Update from Obsidian",
+    "conflictStrategy": "newer",
+    "notificationLocation": "notice"
+  },
+  "syncState": {
+    "repoKey": "windwaker:windwaker:obsidian-sync:main",
+    "files": {}
+  }
+}
